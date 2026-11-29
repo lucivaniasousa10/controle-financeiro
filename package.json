@@ -5,9 +5,7 @@
   "main": "index.js",
   "scripts": {
         "start": "node index.js",
-        "dev": "node --watch index.js",
-        "servidor": "node servidor.js",
-        "servidor:dev": "node --watch servidor.js"
+        "dev": "node servidor.js"
     },
   "keywords": [],
   "author": "",
